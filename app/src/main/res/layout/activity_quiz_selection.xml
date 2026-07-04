@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Quiz Category"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_dark"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/javaBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="☕ Java"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"/>
+
+        <Button
+            android:id="@+id/androidBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="📱 Android"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"/>
+
+        <Button
+            android:id="@+id/dsaBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="💻 DSA"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"/>
+
+        <Button
+            android:id="@+id/aptitudeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🧠 Aptitude"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"/>
+
+        <Button
+            android:id="@+id/randomBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🎲 Random Quiz"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:background="@drawable/rounded_button"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+
+</ScrollView>
